@@ -1,0 +1,7 @@
+{
+  "name": "Cognitive Echo Sentinel",
+  "description": "A bio-acoustic research platform for early detection of neuro-degenerative markers through speech analysis and lexical density tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
